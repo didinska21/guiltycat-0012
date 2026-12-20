@@ -27,7 +27,7 @@ canvas = bytearray(CW * CH * 3)
 INK = (56, 38, 34)
 WALL = (250, 224, 186)
 WALL_LO = (244, 205, 158)
-SHADOW = (196, 152, 128)
+SHADOW = (219, 187, 156)
 TABLE = (176, 116, 72)
 TABLE_DK = (140, 86, 52)
 TABLE_LT = (198, 140, 92)
@@ -237,8 +237,8 @@ def draw():
     for sx, sy, r in [(566, 770, 13), (606, 826, 10), (958, 828, 14),
                       (928, 744, 9), (648, 742, 8), (992, 776, 10)]:
         circle(sx, sy, r, COFFEE)
-    polygon([(884, 848), (916, 848), (908, 946), (892, 946)], COFFEE)
-    circle(900, 956, 13, COFFEE)
+    polygon([(938, 842), (962, 842), (956, 922), (944, 922)], COFFEE)
+    circle(950, 932, 11, COFFEE)
     # steam curls still rising off the fresh spill
     for sx in (716, 812, 900):
         curve([(sx, 736), (sx - 10, 712), (sx - 12, 688), (sx, 664),
